@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
+:root{
+  --siteColor: rgba(38, 38, 185, 0.747);
+  --light-bg: #f8f9fa;
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border: none;
+  outline: none;
+  /* ul li{
+  text-decoration: none;
+  list-style-type: none;
+} */
+}
+body{
+  height: 100svh;
+  max-width: 100svw;
+  font-family: "Indie Flower", cursive;
+  background-color: rgb(90, 89, 89);
+}
+/* .test{
+  width: 100px;
+  height: 100px;
+  background-color: lightsalmon;
+  border-radius: 50%;
+  animation-name: move;
+  animation-duration: 2s;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+} */
+/* .test:hover{
+  transform: scale(0.5) rotate(45deg);
+} */
+
+
+/* @keyframes move {
+  0%{
+    transform: translate(500px);
+  } 
+  100%{
+    transform: traslate(0px);
+  } 
+} */
+
+/* @keyframes move {
+  0%{
+    transform: translate(0px);
+  } 
+  25%{
+    transform: translate(500px);
+  } 
+  50%{
+    transform: translate(500px, 500px);
+  }
+  75%{
+    transform: translate(0,500px);
+  }
+  100%{
+    transform: translate(250px, 250px);
+  }
+} */
+
+h2{
+  color: white;
+  text-align: center;
+  margin-bottom: 50px;
+}
+h2::before{
+  content: "|"; 
+  animation-name: typing;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+}
+@keyframes typing {
+  0%{
+    content: "|";
+  }
+  20%{
+    content: "WoW!!|";
+  }
+  40%{
+    content: "WoW!!!now|";
+  }
+  60%{
+    content: "WoW!!!now i can|";
+  }
+  80%{
+    content: "WoW!!!now i can see|";
+  }
+  100%{
+    content: "WoW!!!now i can see you.|";
+  }
+}
+.eye{
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+
+}
+.white{
+  width: 25%;
+  height: 400px;
+  background-color: white ;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.black{
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-color: rgb(0, 0, 0);
+  animation-name: move;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  animation-fill-mode: forwards;
+
+}
+@keyframes move {
+  0%{
+    transform: translate(0px);
+  }
+  50%{
+    transform: translate(125px);
+  }
+  75%{
+    transform: translate(0px);
+  }
+  100%{
+    transform: translate(-125px);
+  }
+}
